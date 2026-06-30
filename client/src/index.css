@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #e6edf3;
+  background: #080b11;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.018) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.018) 1px, transparent 1px),
+    linear-gradient(180deg, #07090d 0%, #090d14 48%, #07090d 100%);
+  background-size: 28px 28px, 28px 28px, auto;
+  font-family: "DM Sans", sans-serif;
+}
+
+button, input, select {
+  font: inherit;
+}
+
+@layer components {
+  .glass {
+    @apply border border-vault-border bg-vault-surface/90 backdrop-blur-xl;
+  }
+
+  .panel {
+    @apply border border-vault-border bg-vault-surface/90 shadow-[inset_0_1px_0_rgba(255,255,255,0.04)];
+  }
+
+  .panel-title {
+    @apply font-mono text-[11px] uppercase tracking-normal text-vault-muted;
+  }
+
+  .card-hover {
+    @apply transition duration-200 hover:-translate-y-0.5 hover:border-vault-accent/40 hover:shadow-[0_18px_60px_rgba(0,255,136,0.08)];
+  }
+
+  .number-font {
+    @apply font-mono;
+  }
+
+  .positive {
+    @apply text-vault-accent;
+  }
+
+  .negative {
+    @apply text-vault-red;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1c2333;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00ff88;
+}
