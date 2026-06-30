@@ -1,0 +1,9 @@
+node_modules/
+client/node_modules/
+client/dist/
+.env
+vault.db
+vault.db-shm
+vault.db-wal
+.DS_Store
+npm-debug.log*
